@@ -1,0 +1,22 @@
+.ghost-glow {
+  box-shadow: 0 0 15px 5px rgba(168, 85, 247, 0.6);
+  animation: ghostPulse 2s infinite;
+  border-radius: 9999px;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes ghostPulse {
+  0% {
+    box-shadow: 0 0 5px 2px rgba(168, 85, 247, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px 8px rgba(168, 85, 247, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 5px 2px rgba(168, 85, 247, 0.4);
+  }
+}
